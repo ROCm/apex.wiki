@@ -22,3 +22,8 @@ python3.6 setup.py install --cuda_ext
 ```
 python3.6 setup.py install --cuda_ext --cpp_ext
 ```
+5. ### Install apex via using ninja and directly using pip3.6:
+```
+pip3.6 install ninja
+pip3.6 install -v --install-option="--cpp_ext" --install-option="--cuda_ext" 'git+https://github.com/ROCmSoftwarePlatform/apex.git'
+```
